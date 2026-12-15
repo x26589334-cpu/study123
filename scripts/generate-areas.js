@@ -103,12 +103,12 @@ function header() {
   return `<header>
   <div class="wrap nav">
     <a href="/" class="logo"><span class="logo-mark">123</span>스터디123</a>
-    <a class="nav-cta" href="tel:010-3951-0535">상담 신청 010-3951-0535</a>
+    <a class="nav-cta" href="/#apply">상담 신청</a>
   </div>
 </header>
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="tel:010-3951-0535">☎ 전화</a>
-  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
   <a class="mobile-cta-apply" href="/#apply">상담 신청</a>
 </div>`;
 }
@@ -190,8 +190,8 @@ ${districtLinks ? `<section>
       <h2>${esc(region.name)} ${esc(track.label)}, 무료 상담을 신청하세요</h2>
       <p>상담 신청 후 24시간 이내에 직접 연락드립니다. 진단은 무료이며, 강요된 등록 절차가 없습니다.</p>
       <div class="mini-cta-actions">
-        <a class="btn-primary" href="tel:010-3951-0535">☎ 전화 상담</a>
-        <a class="btn-primary" style="background:#FEE500; color:#191919;" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카카오톡 상담</a>
+        <a class="btn-primary" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅 상담</a>
+        <a class="btn-primary" style="background:#FEE500; color:#191919;" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카카오톡 상담</a>
         <a class="btn-ghost" style="background:transparent; color:#fff; border-color:rgba(255,255,255,0.35);" href="/#apply">상담 신청서 작성하기</a>
       </div>
       <p style="margin-top:16px; font-size:13px;">${esc(region.name)}의 다른 과정: ${otherTracks}</p>
@@ -254,8 +254,8 @@ ${faqMini()}
       <h2>${esc(district_)} ${esc(track.label)}, 무료 상담을 신청하세요</h2>
       <p>상담 신청 후 24시간 이내에 직접 연락드립니다. 진단은 무료이며, 강요된 등록 절차가 없습니다.</p>
       <div class="mini-cta-actions">
-        <a class="btn-primary" href="tel:010-3951-0535">☎ 전화 상담</a>
-        <a class="btn-primary" style="background:#FEE500; color:#191919;" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카카오톡 상담</a>
+        <a class="btn-primary" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅 상담</a>
+        <a class="btn-primary" style="background:#FEE500; color:#191919;" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카카오톡 상담</a>
         <a class="btn-ghost" style="background:transparent; color:#fff; border-color:rgba(255,255,255,0.35);" href="/#apply">상담 신청서 작성하기</a>
       </div>
       <p style="margin-top:8px;"><a href="${parentUrl}" style="color:#fff; text-decoration:underline;">${esc(region.name)} 전체 보기 →</a> · <a href="/areas/" style="color:#fff; text-decoration:underline;">전국 지역별 검정고시 전체 보기 →</a></p>

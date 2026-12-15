@@ -45,17 +45,8 @@ function submitApplyForm(){
     body: (function(o){var p=new URLSearchParams();p.set('sheet','인수사이트');p.set('사이트','스터디123');p.set('_form','상담신청');p.set('이름',o.name||'');p.set('연락처',o.phone||'');p.set('대상',o.grade||'');p.set('현재상황',o.subject||'');p.set('내용',o.message||'');p.set('신청페이지',location.href);return p;})({ site: '스터디123', name: name, phone: phone, grade: level, subject: situation, message: '[수업방식: ' + format + ', 목표회차: ' + term + '] ' + (message || '(없음)') })
   }).catch(function(err){ console.error('구글시트 전송 실패:', err); });
 
-  window.open('https://open.kakao.com/o/sOXeVnpi', '_blank', 'noopener');
 
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(summary).then(function(){
-      alert('신청 내용이 복사되었습니다.\n곧 열리는(또는 열린) 카카오톡 채팅창에 붙여넣기(꾹 눌러서 붙여넣기) 해주세요!');
-    }).catch(function(){
-      alert('아래 오픈채팅에서 다음 내용으로 상담 신청해주세요:\n\n' + summary);
-    });
-  } else {
-    alert('아래 오픈채팅에서 다음 내용으로 상담 신청해주세요:\n\n' + summary);
-  }
+  alert('신청이 접수되었습니다.\n확인 후 빠르게 연락드리겠습니다.');
 }
 
 /* ---------- Mobile nav toggle (all pages) ---------- */
