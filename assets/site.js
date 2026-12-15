@@ -40,9 +40,9 @@ function submitApplyForm(){
 
   // window.open must fire synchronously from the click handler, or browsers
   // treat it as a blocked popup instead of a user-initiated action.
-  fetch('https://script.google.com/macros/s/AKfycbwOqTTLkqZ_frFyT6N0QcjYZT3jsG0puhq9wRmrQSPxhFgn0fXET3AoGVj4PiHMNHcg/exec', {
-    method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' },
-    body: JSON.stringify({ site: '스터디123', name: name, phone: phone, grade: level, subject: situation, message: '[수업방식: ' + format + ', 목표회차: ' + term + '] ' + (message || '(없음)') })
+  fetch('https://script.google.com/macros/s/AKfycbznAb0ZOODlNp-ckR5fvkqtVQijwuJ9Gl0G4KxDrfp-K7zM4fcfMMp5qDhAbwNkvYQG/exec', {
+    method: 'POST', mode: 'no-cors',
+    body: (function(o){var p=new URLSearchParams();p.set('sheet','인수사이트');p.set('사이트','스터디123');p.set('_form','상담신청');p.set('이름',o.name||'');p.set('연락처',o.phone||'');p.set('대상',o.grade||'');p.set('현재상황',o.subject||'');p.set('내용',o.message||'');p.set('신청페이지',location.href);return p;})({ site: '스터디123', name: name, phone: phone, grade: level, subject: situation, message: '[수업방식: ' + format + ', 목표회차: ' + term + '] ' + (message || '(없음)') })
   }).catch(function(err){ console.error('구글시트 전송 실패:', err); });
 
   window.open('https://open.kakao.com/o/sOXeVnpi', '_blank', 'noopener');
